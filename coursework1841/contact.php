@@ -161,7 +161,6 @@ if ($_POST) {
         </div>
     </nav>
 
-    <!-- Hiển thị thông báo từ session -->
     <?php if (isset($_SESSION['success'])): ?>
         <div class="alert alert-success alert-dismissible fade show m-3" role="alert">
             <?php echo $_SESSION['success']; unset($_SESSION['success']); ?>
@@ -184,7 +183,6 @@ if ($_POST) {
                         <h2 class="text-center mb-4">Contact Us</h2>
                         <p class="text-center text-muted mb-4">Have questions or feedback? We'd love to hear from you.</p>
                         
-                        <!-- Hiển thị thông báo -->
                         <?php if (!empty($success)): ?>
                             <div class="alert alert-success alert-dismissible fade show" role="alert">
                                 <?php echo $success; ?>
@@ -299,4 +297,5 @@ if ($_POST) {
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
+
 </html>
