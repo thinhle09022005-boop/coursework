@@ -77,7 +77,6 @@
         </div>
     </nav>
 
-    <!-- Hiển thị thông báo từ session -->
     <?php if (isset($_SESSION['success'])): ?>
         <div class="alert alert-success alert-dismissible fade show m-3" role="alert">
             <?php echo $_SESSION['success']; unset($_SESSION['success']); ?>
@@ -90,4 +89,5 @@
             <?php echo $_SESSION['error']; unset($_SESSION['error']); ?>
             <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
         </div>
+
     <?php endif; ?>
